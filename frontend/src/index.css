@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-inter: "Inter", sans-serif;
+  --font-dm-serif: "DM Serif Display", serif;
+  --font-roboto-mono: "Roboto Mono", monospace;
+
+  --color-cream: #F7F3EE;
+  --color-surface: #EDE6DC;
+  --color-line: #DDD4C8;
+  --color-ink: #352A24;
+  --color-umber: #664930;
+  --color-clay: #997E67;
+  --color-charcoal: #242421;
+  --color-offwhite: #F5F3ED;
+}
+
+html {
+  scroll-behavior: smooth;
+}
