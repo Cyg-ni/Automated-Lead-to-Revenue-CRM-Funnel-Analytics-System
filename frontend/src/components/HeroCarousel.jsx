@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from "react";
-import ProcessSection from "./ProcessSection";
 
 // Swap these URLs for your real screenshots later (e.g., "/images/dashboard.png")
 const DUMMY_IMAGES = [
@@ -68,8 +67,12 @@ export default function HeroCarousel() {
 
         el.style.transform = `translate3d(${x}px, 0, 0) perspective(850px) rotateY(${rotateY}deg) scale(${scale})`;
         el.style.zIndex = String(Math.round(50 - abs * 5));
+       
+        el.style.zIndex = String(Math.max(1, Math.round(20 - abs * 3)));
       }
     };
+
+    
 
     const tick = (now) => {
       const dt = Math.min((now - prevTime) / 1000, 0.05);
@@ -162,7 +165,7 @@ export default function HeroCarousel() {
 
   return (
     <div
-      className={`relative w-full overflow-hidden overscroll-x-contain py-6 select-none touch-pan-y ${
+      className={`relative isolate z-0 w-full overflow-hidden overscroll-x-contain py-6 select-none touch-pan-y ${
         isDragging ? "cursor-grabbing" : "cursor-grab"
       }`}
       onMouseEnter={() => {
